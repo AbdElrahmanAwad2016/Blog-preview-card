@@ -16,7 +16,7 @@ body {
 .card {
   background-color: #ffffff;
   width: 380px;
-  border-radius: 10px;
+  border-radius: 15px;
   border: 1px solid #121212;
   padding: 20px;
   box-shadow: 6px 6px #121212;
@@ -75,4 +75,5 @@ h1 + p {
 
 .writer img {
   width: 30px;
+
 }
